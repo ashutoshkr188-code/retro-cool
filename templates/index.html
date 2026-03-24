@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RETRO-COOL Calculator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h1>🌿 RETRO-COOL Calculator</h1>
+
+<div class="container">
+
+    <input type="number" id="area" placeholder="Area (m²)">
+
+    <select id="city">
+        <option value="delhi">Delhi</option>
+        <option value="jaipur">Jaipur</option>
+        <option value="mumbai">Mumbai</option>
+    </select>
+
+    <select id="roof">
+        <option value="normal">Normal Roof</option>
+        <option value="cool">Cool Roof</option>
+        <option value="shaded">Shaded Roof</option>
+    </select>
+
+    <label>
+        <input type="checkbox" id="insulation"> Insulation
+    </label>
+
+    <select id="ac">
+        <option value="normal">Normal AC</option>
+        <option value="inverter">Inverter AC</option>
+    </select>
+
+    <input type="number" id="hours" placeholder="Usage Hours per Day">
+
+    <button onclick="calculate()">Calculate</button>
+
+</div>
+
+<div class="results">
+    <h2>Results</h2>
+    <p>🌡 Temp Reduction: <span id="temp"></span> °C</p>
+    <p>⚡ Energy Saved: <span id="energy"></span> kWh/year</p>
+    <p>💰 Cost Saved: ₹<span id="cost"></span></p>
+    <p>🌍 CO₂ Reduced: <span id="co2"></span> kg</p>
+    <p>📉 Payback Period: <span id="payback"></span> years</p>
+    <p id="insight"></p>
+</div>
+
+<canvas id="energyChart"></canvas>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
